@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/calculator-for-kids-with-quiz/static/css/main.065c4734.css",
+    "main.js": "/calculator-for-kids-with-quiz/static/js/main.7d07c97b.js",
+    "static/js/453.90961ab4.chunk.js": "/calculator-for-kids-with-quiz/static/js/453.90961ab4.chunk.js",
+    "index.html": "/calculator-for-kids-with-quiz/index.html",
+    "main.065c4734.css.map": "/calculator-for-kids-with-quiz/static/css/main.065c4734.css.map",
+    "main.7d07c97b.js.map": "/calculator-for-kids-with-quiz/static/js/main.7d07c97b.js.map",
+    "453.90961ab4.chunk.js.map": "/calculator-for-kids-with-quiz/static/js/453.90961ab4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.065c4734.css",
+    "static/js/main.7d07c97b.js"
+  ]
+}
